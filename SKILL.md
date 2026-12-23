@@ -13,6 +13,11 @@ The goal is never "a translation". The goal is the copy a good native
 copywriter in that market would have written from the same facts. The source
 language is the source of FACTS, not of sentences.
 
+Every localized page must be optimized to rank in the target language. The
+title, H1 and key headings must use keywords people actually search for in
+that market and must exclude source-language or foreign terms with little or
+no local search demand.
+
 An anti-AI-writing or humanizer skill is optional. Use one only if it fits the
 target language. If a project has its own voice skill, follow it too.
 
@@ -82,11 +87,20 @@ attack it for translationese.
    form field names. Use the target-language counterparts for links between
    localized pages, and document any markup changes the localized page needs.
 7. **Independent native-ear review, one reviewer per language.** Brief a
-   separate agent as a demanding native copy editor. Give it the research
-   brief, the fact sheet and the source pages. Ask it to check facts against
-   the fact sheet and report must-fix and optional findings with exact
-   replacement strings. If a separate agent is unavailable, do a dedicated
-   review pass yourself and label it a self-review.
+   separate agent as a demanding native copy editor. Give it the draft,
+   research brief, target queries and intent, fact sheet and source pages.
+   Have it check:
+   - Whether the copy sounds natural to a native reader and matches the
+     fact sheet.
+   - Whether loanwords and jargon in the title, H1, other headings and body
+     follow the vocabulary rule below. Judge familiarity from a typical
+     target reader's perspective.
+   - Whether target-market evidence shows that the title, H1 and key headings
+     use target-language wording people search for with the intended meaning.
+   Require the reviewer to mark every failed check as must-fix. Ask for
+   exact replacement strings for both must-fix and optional findings.
+   If a separate agent is unavailable, do a dedicated review pass yourself
+   and label it a self-review.
 8. **Judge every finding yourself** and apply the good ones. Reject any
    suggestion that adds a fact, a promise or a positioning change.
 9. **Verify mechanically and visually** (checklist below) before presenting.
@@ -98,9 +112,9 @@ translationese too.
 
 - **Queries and intent.** If Search Console is connected, pull each language's
   own queries and ranking positions per page first. Each language targets
-  its own phrase. Never translate the English keyword. Choose one primary
-  query and 2-5 close variants per page. In each language, give each URL one
-  search intent and each intent one URL. For a local service site, the
+  its own phrase. Never translate the source-language keyword. Choose one
+  primary query and 2-5 close variants per page. In each language, give each
+  URL one search intent and each intent one URL. For a local service site, the
   homepage owns the main "service + city" phrase. Guides and articles get
   their own question phrases and must never open their titles with the
   homepage phrase. Never change a URL to add a keyword.
@@ -110,6 +124,18 @@ translationese too.
   distinct from the title. If a page ranks in the top 10 and gets clicks
   in that language, keep its ranking words in the title and H1. Match the
   share title (`og:title`) to the page title.
+- **Vocabulary.** The title, H1 and key headings must use natural
+  target-language wording that typical target readers understand and search
+  for. All headings must make sense on their own. Exclude source-language or
+  foreign terms with little or no local search demand from titles and headings.
+  Keep a potentially unfamiliar foreign term or jargon there only if typical
+  target readers understand it and local query evidence (Search Console
+  queries, autocomplete or keyword data) shows they commonly use it in
+  searches with that intent. Require evidence of common use beyond niche
+  autocomplete suggestions. Treat ranking pages as evidence of intent alone.
+  Replace unfamiliar terms in titles and headings with a natural local
+  equivalent that preserves the facts. In the body, replace unfamiliar terms
+  or explain them in plain words at first use.
 - **Meta description.** State the offer, name the location for local pages,
   give one detail readers can compare (starting price, timing, or an
   inclusion), and tell them what to do next. Use 140-160 characters as a
@@ -145,9 +171,9 @@ translationese too.
 - Saying things differently, or saying different things, when that is what
   a native writer would do, as long as every fact stays true to the source.
   Headlines and slogans should be reinvented, not translated.
-- Dropping English rhetoric that does not transfer. Remove rhetorical
-  questions, puns, "not X but Y" contrasts and slogans like "honest prices".
-  State the concrete fact instead.
+- Dropping source-language rhetoric that does not transfer. Remove
+  rhetorical questions, puns, "not X but Y" contrasts and slogans like
+  "honest prices". State the concrete fact instead.
 - Adding a market-specific clarification of an existing fact when that
   market commonly misunderstands it, after the user approves it. Example:
   "the listed price includes local taxes".
