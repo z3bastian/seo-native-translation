@@ -1,14 +1,52 @@
-# Native-sounding website translation for SEO and GEO
+# Native Translation
 
-`native-translation` is an AI agent skill for translating website content into
-natural, native-sounding copy in the target language instead of translating
-word for word. It preserves the source facts, researches how native writers
-address the audience, and follows SEO and GEO (AI search) best practices. It
-also supports ads, emails, and documents.
+Translate a message, website, ad or document into language that fits its
+readers. The skill starts with the facts, drafts for the local audience,
+then checks the wording and meaning separately.
 
-Literal translations often carry over the source language's word order, rhythm,
-and level of formality. That can make copy sound stiff in languages such as
-Thai, Japanese, and Korean even when the meaning is accurate.
+## Try it
+
+> Use native-translation for this booking message. Write in Thai for
+> customers of a scooter rental shop. Keep it friendly and concise.
+> “A refundable deposit is required. We’ll confirm the amount before
+> you book. You’ll get it back at the end of the rental.”
+
+Here's how a shop might say it in Thai.
+
+> เช่ารถกับเราต้องวางเงินประกัน เราจะแจ้งยอดให้ทราบก่อนจอง
+> และคืนเงินประกันให้เมื่อสิ้นสุดการเช่า
+
+The timing matters. The amount is confirmed before booking. The source
+leaves the payment date open, so the Thai does too.
+
+## What gets checked
+
+- **Local usage.** The writer checks how similar businesses speak to this
+  audience and drafts from the facts.
+- **Two blind reviews.** A reader and an editor see only the new copy and
+  the audience brief. Hosts without isolated agents can run a self-review
+  and disclose that limitation.
+- **Accuracy.** The writer checks the edited copy against the original for
+  omissions, extra promises, numbers and conditions.
+- **Website content.** When relevant, the writer checks local search intent,
+  titles and headings, and how the page reads in search and AI answers.
+
+## Languages
+
+[Dedicated guidance](SKILL.md#language-coverage) covers 16 language and
+market combinations.
+
+- **North America** · English (US)
+- **East Asia** · Japanese (Japan), Korean (South Korea), Traditional
+  Chinese (Taiwan), Simplified Chinese (mainland China)
+- **Southeast Asia** · Thai (Thailand), Malay (Malaysia), Indonesian (Indonesia)
+- **Europe** · German (Germany), French (France), Spanish (Spain),
+  Italian (Italy), Dutch (Netherlands), Polish (Poland), Russian (Russia)
+  and Ukrainian (Ukraine)
+
+Other languages and regions use the general workflow with fresh local
+research. A language listing describes the guidance available. Quality
+still depends on the text, the model and the evidence available.
 
 ## Install and use
 
